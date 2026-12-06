@@ -18,9 +18,9 @@ I build risk engines and order-flow tooling, and I write down what the measureme
 
 ## 01 · riskengine-var — do the VaR models hold up on real data?
 
-[![riskengine coverage backtest](assets/coverage-backtest.png)](assets/coverage-backtest.png)
+[![riskengine coverage backtest](assets/coverage-backtest-v1.png)](assets/coverage-backtest-v1.png)
 
-![riskengine coverage animation](assets/5-riskengine-coverage.gif)
+![riskengine coverage animation](assets/riskengine-coverage.gif)
 
 **Question.** A 99% one-day VaR number is a claim about how often you should be wrong. Which of the standard estimators keep that promise on a real portfolio, and which only look right in-sample?
 

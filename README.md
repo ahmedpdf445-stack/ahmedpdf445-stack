@@ -18,7 +18,7 @@ I build risk engines and order-flow tooling, and I write down what the measureme
 
 ## 01 · riskengine-var — do the VaR models hold up on real data?
 
-[![riskengine coverage backtest](assets/coverage-backtest-v1.png)](assets/coverage-backtest-v1.png)
+[![riskengine coverage backtest](assets/coverage-backtest.png)](assets/coverage-backtest.png)
 
 ![riskengine coverage animation](assets/riskengine-coverage.gif)
 
@@ -38,7 +38,7 @@ I build risk engines and order-flow tooling, and I write down what the measureme
 
 [![ghost detection sensitivity](assets/detection-sensitivity.png)](assets/detection-sensitivity.png)
 
-![ghost sensitivity animation](assets/6-ghost-sensitivity.gif)
+![ghost sensitivity animation](assets/ghost-sensitivity.gif)
 
 **Question.** A large order is worked as dozens of small child orders. If another participant is reconstructing that parent and trading in front of it, can you see it in public market data alone, and how much of the parent would they have to copy before you could?
 
@@ -61,7 +61,9 @@ flowchart LR
 
 `pip install ghost-engine` · [PyPI](https://pypi.org/project/ghost-engine/) · [source](https://github.com/ahmedpdf445-stack/ghost-engine) · [results](https://ahmedpdf445-stack.github.io/ghost/results.html) · 16 tests
 
-▶ [GHOST demo, 3-minute synthetic run (mp4, 6.6 MB)](assets/7-GHOST_BYOF_synthetic_run_1080p-6ad58e6b.mp4)
+[![GHOST demo: a 3-minute synthetic run](assets/ghost-demo-poster.png)](assets/ghost-demo.mp4)
+
+*Three-minute GHOST run on a synthetic dataset with a planted 8 ms copier. Synthetic throughout, not a market finding.*
 
 ---
 

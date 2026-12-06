@@ -18,8 +18,9 @@ I build risk engines and order-flow tooling, and I write down what the measureme
 
 ## 01 · riskengine-var — do the VaR models hold up on real data?
 
-[![riskengine coverage backtest](assets/1-coverage-backtest.png)](assets/1-coverage-backtest.png)
+[![riskengine coverage backtest](assets/coverage-backtest.png)](assets/coverage-backtest.png)
 
+![riskengine coverage animation](assets/5-riskengine-coverage.gif)
 
 **Question.** A 99% one-day VaR number is a claim about how often you should be wrong. Which of the standard estimators keep that promise on a real portfolio, and which only look right in-sample?
 
@@ -35,8 +36,9 @@ I build risk engines and order-flow tooling, and I write down what the measureme
 
 ## 02 · ghost-engine — is anyone copying a large order?
 
-[![ghost detection sensitivity](assets/6-detection-sensitivity.png)](assets/6-detection-sensitivity.png)
+[![ghost detection sensitivity](assets/detection-sensitivity.png)](assets/detection-sensitivity.png)
 
+![ghost sensitivity animation](assets/6-ghost-sensitivity.gif)
 
 **Question.** A large order is worked as dozens of small child orders. If another participant is reconstructing that parent and trading in front of it, can you see it in public market data alone, and how much of the parent would they have to copy before you could?
 
@@ -59,6 +61,7 @@ flowchart LR
 
 `pip install ghost-engine` · [PyPI](https://pypi.org/project/ghost-engine/) · [source](https://github.com/ahmedpdf445-stack/ghost-engine) · [results](https://ahmedpdf445-stack.github.io/ghost/results.html) · 16 tests
 
+▶ [GHOST demo, 3-minute synthetic run (mp4, 6.6 MB)](assets/7-GHOST_BYOF_synthetic_run_1080p-6ad58e6b.mp4)
 
 ---
 

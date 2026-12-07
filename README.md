@@ -18,7 +18,7 @@ I build risk engines and order-flow tooling, and I write down what the measureme
 
 ## 01 · riskengine-var — do the VaR models hold up on real data?
 
-[![riskengine coverage backtest](assets/5-coverage-backtest.png)](assets/5-coverage-backtest.png)
+[![riskengine coverage backtest](assets/7-coverage-backtest.png)](assets/7-coverage-backtest.png)
 
 ![riskengine coverage animation](assets/riskengine-coverage.gif)
 
@@ -80,7 +80,7 @@ I build risk engines and order-flow tooling, and I write down what the measureme
 
 ## 01 · riskengine-var — do the VaR models hold up on real data?
 
-[![riskengine coverage backtest](assets/5-coverage-backtest.png)](assets/5-coverage-backtest.png)
+[![riskengine coverage backtest](assets/7-coverage-backtest.png)](assets/7-coverage-backtest.png)
 
 ![riskengine coverage animation](assets/riskengine-coverage.gif)
 

@@ -2,7 +2,7 @@
 
 # Ahmed Emad
 
-**AI Super Cyber Security. Detection systems on real market and network data, built in the open.**
+**Critical National Security Infrastructure. Detection systems on real market and network data, built in the open.**
 
 [![riskengine-var on PyPI](https://img.shields.io/pypi/v/riskengine-var?label=riskengine-var&color=0f766e)](https://pypi.org/project/riskengine-var/)
 [![ghost-engine on PyPI](https://img.shields.io/pypi/v/ghost-engine?label=ghost-engine&color=0f766e)](https://pypi.org/project/ghost-engine/)

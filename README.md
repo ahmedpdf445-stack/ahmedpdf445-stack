@@ -2,7 +2,7 @@
 
 # Ahmed Emad
 
-**Critical National Security Infrastructure. Detection systems on real market and network data, built in the open.**
+**Founder, Sentinel Holdings Group. I build Python and AI systems for market data and execution measurement.**
 
 [![riskengine-var on PyPI](https://img.shields.io/pypi/v/riskengine-var?label=riskengine-var&color=0f766e)](https://pypi.org/project/riskengine-var/)
 [![ghost-engine on PyPI](https://img.shields.io/pypi/v/ghost-engine?label=ghost-engine&color=0f766e)](https://pypi.org/project/ghost-engine/)
@@ -12,7 +12,9 @@
 
 </div>
 
-I build risk engines and order-flow tooling, and I write down what the measurements say, including when the answer is no. Two libraries are on PyPI, each with a published validation report behind it. Every number below is produced by code in the linked repo, and the charts are generated from the repo's own results files, not drawn by hand.
+I founded Sentinel Holdings Group, a software company in Egypt. I build Python and AI systems on real market and network data: execution measurement for trading desks, risk tooling, and Arabic-first marketing tools. Sentinel Fill Audit is live: a $299 report that measures what a desk's fills actually cost, from its own fill log and public market data.
+
+Everything below is evidence rather than a claim. Two libraries are on PyPI, each with a published validation report behind it. Every number comes from code in the linked repo, and the charts are generated from the repos' own results files, not drawn by hand.
 
 ---
 
@@ -94,7 +96,7 @@ In-sample Sharpe is roughly double the out-of-sample Sharpe on equities, and tha
 
 ## 05 · Sentinel Group
 
-Sentinel Group is the name this work is published under: independent research and tooling for market risk and market microstructure, shipped as open-source libraries with their validation reports and negative results attached.
+Sentinel Holdings Group is the name this work is published under: independent research and tooling for market risk and market microstructure, shipped as open-source libraries with their validation reports and negative results attached.
 
 The method is the same in every project here. State the question, fix the method before looking at the answer, publish the sensitivity test alongside the result, and write the limits down before anyone asks. What exists today is on this page: two PyPI packages, the validation and results documents behind them, and the systems above. [Company page](https://www.linkedin.com/company/sentinel-holdings-group/)
 

@@ -94,7 +94,7 @@ In-sample Sharpe is roughly double the out-of-sample Sharpe on equities, and tha
 
 ---
 
-## 05 · Sentinel Group
+## 05 · Sentinel Holdings Group
 
 Sentinel Group is the name this work is published under: independent research and tooling for market risk and market microstructure, shipped as open-source libraries with their validation reports and negative results attached.
 

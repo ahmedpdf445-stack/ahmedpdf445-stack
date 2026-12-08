@@ -96,7 +96,7 @@ In-sample Sharpe is roughly double the out-of-sample Sharpe on equities, and tha
 
 ## 05 · Sentinel Group
 
-Sentinel Holdings Group is the name this work is published under: independent research and tooling for market risk and market microstructure, shipped as open-source libraries with their validation reports and negative results attached.
+Sentinel Group is the name this work is published under: independent research and tooling for market risk and market microstructure, shipped as open-source libraries with their validation reports and negative results attached.
 
 The method is the same in every project here. State the question, fix the method before looking at the answer, publish the sensitivity test alongside the result, and write the limits down before anyone asks. What exists today is on this page: two PyPI packages, the validation and results documents behind them, and the systems above. [Company page](https://www.linkedin.com/company/sentinel-holdings-group/)
 

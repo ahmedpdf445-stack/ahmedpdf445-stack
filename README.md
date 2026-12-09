@@ -12,7 +12,7 @@
 
 </div>
 
-I founded Sentinel Holdings Group, a software company in Egypt. I build Python and AI systems on real market and network data: execution measurement for trading desks, risk tooling, and Arabic-first marketing tools. Sentinel Fill Audit is live: a $299 report that measures what a desk's fills actually cost, from its own fill log and public market data.
+I founded Sentinel Holdings Group, a software company. I build Python and AI systems on real market and network data: execution measurement for trading desks, risk tooling, and Arabic-first marketing tools. Sentinel Fill Audit is live: a $299 report that measures what a desk's fills actually cost, from its own fill log and public market data.
 
 Everything below is evidence rather than a claim. Two libraries are on PyPI, each with a published validation report behind it. Every number comes from code in the linked repo, and the charts are generated from the repos' own results files, not drawn by hand.
 

@@ -86,7 +86,17 @@ In-sample Sharpe is roughly double the out-of-sample Sharpe on equities, and tha
 
 ---
 
-## 04 · other systems
+## 04 · BACKTEST-LIAR — is that backtest evidence, or the product of a search?
+
+**[BACKTEST-LIAR](https://github.com/sentinel-risk-lab/backtest-liar)** — a lie detector for trading strategies. It runs a deflated Sharpe ratio, out-of-sample retention, probability of backtest overfitting by CSCV, a surrogate-market test over rebuilt markets, fold stability and a look-ahead probe, then prints one score from 0 to 100 with a verdict. A bot that searched 900 configurations reports +79.6% and a Sharpe of 0.97; it scores 77/100, OVERFITTED - DO NOT TRADE, corrected Sharpe -0.51. A trend follower with parameters fixed in advance scores 0/100, LIKELY REAL - STILL VERIFY.
+
+**Limits.** It cannot see a leak in a data feed it never receives, survivorship bias in a price history filtered before it arrived, or a strategy that is real today and stops working tomorrow. A 0/100 means no evidence of overfitting in what you gave it, not trade this.
+
+`python main.py run` · [source](https://github.com/sentinel-risk-lab/backtest-liar) · [release notes](https://github.com/sentinel-risk-lab/backtest-liar/releases/tag/v1.0.0) · 87 tests
+
+---
+
+## 05 · other systems
 
 **[SHIELD](https://github.com/ahmedpdf445-stack/shield-multi-agent)** — five agents in pure Python with no agent framework: a hand-written message bus, per-agent state machines, a watchdog, and MITRE ATT&CK mapping, correlating an open port and a brute-force burst into one incident. A from-scratch systems exercise, not an XDR. 12 tests.
 
@@ -94,7 +104,7 @@ In-sample Sharpe is roughly double the out-of-sample Sharpe on equities, and tha
 
 ---
 
-## 05 · Sentinel Holdings Group
+## 06 · Sentinel Holdings Group
 
 Sentinel Group is the name this work is published under: independent research and tooling for market risk and market microstructure, shipped as open-source libraries with their validation reports and negative results attached.
 
@@ -102,7 +112,7 @@ The method is the same in every project here. State the question, fix the method
 
 ---
 
-## 06 · how I work
+## 07 · how I work
 
 - Failing tests are reported as failures. `docs/VALIDATION.md` says REJECT six times and does not tune the window until it doesn't.
 - Every project ships a limits section. riskengine says it is not Aladdin. SHIELD says it is not an XDR. KERNEL-SENTINEL says it does not see the kernel.
